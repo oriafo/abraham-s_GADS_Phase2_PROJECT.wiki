@@ -12,4 +12,4 @@
 
      folder "challenge_1" holds the screen-shot of fifteen (15) completed lab with a 100% score as 
      requested in the assignment while the folder "challenge_2 holds the documentation of implemented 
-     labs using the 100% command line.
+     labs using command line all-through.
