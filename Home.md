@@ -1,4 +1,4 @@
-###  abraham-s_GADS_Phase2_PROJECT
+###  abraham's Google Cloud Platform Phase 2 project Solutions of the Google Africa Development Scholarship 2020
 ***
      This is a solution to the project work assignment in phase 2 of the Google African Development 
      Scholarship Programme.
@@ -10,6 +10,6 @@
      challenge_1 &
      challenge_2
 
-     folder "challenge_1" holds the screen-shot of fifteen (15) completed lab with a 100% score as 
+     folder "challenge_1" holds the screenshot of fifteen (15) completed lab with a 100% score as 
      requested in the assignment while the folder "challenge_2 holds the documentation of implemented 
      labs using command line all-through.
