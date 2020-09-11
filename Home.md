@@ -2,7 +2,7 @@
 ***
      This is a solution to the project work assignment in phase 2 of the Google African Development Scholarship Programme.
 
-     uploaded above is a Folder with the name "Submit Folder", which has two different folders for the solutions to each of the challenges given in phase 2 
+     uploaded above is a Folder with the name "Submit Folder", which has two different folders for the solutions to each  the challenges given in phase 2 
      of the Google African Development Scholarship Programme 2020, namely;
      
      challenge_1 &
